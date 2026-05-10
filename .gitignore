@@ -1,0 +1,29 @@
+# Папки виртуальных окружений (все venv*)
+venv/
+venv310/
+venv/Scripts/
+venv/Scripts/Activate.ps1
+venv*/
+
+# Зависимости Python (их установит Render через requirements.txt)
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# База данных SQLite (не нужна в репозитории)
+*.db
+
+# Папка node_modules фронтенда (Render установит сам)
+frontend/node_modules/
+
+# Статическая сборка React (создаётся на Render)
+frontend/build/
+
+# Системные и временные файлы
+.DS_Store
+Thumbs.db
+*.log
+uploads/
